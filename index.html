@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hasna Putri Aleta - Profil Profesional</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Arial', 'Segoe UI', sans-serif;
+      line-height: 1.6;
+      background: #f8f9fa;
+      color: #2c3e50;
+    }
+
+    /* HEADER PROFESIONAL */
+    .header-container {
+  background-image: url('perusahaan.jpg');
+  color: white;
+  padding: 3rem 0;
+}
+
+
+    .header-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 200px 1fr;
+      gap: 2rem;
+      align-items: center;
+      padding: 0 2rem;
+    }
+
+    .profile-image {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+      object-fit: cover;
+      background: white;
+    }
+
+    .profile-info h1 {
+      font-size: 2.8rem;
+      font-weight: 300;
+      margin-bottom: 0.5rem;
+      letter-spacing: 1px;
+    }
+
+    .profile-title {
+      font-size: 1.2rem;
+      opacity: 0.9;
+      font-weight: 400;
+      margin-bottom: 1rem;
+    }
+
+    .profile-summary {
+      font-size: 1rem;
+      opacity: 0.85;
+      max-width: 600px;
+      line-height: 1.5;
+    }
+
+    /* NAVIGATION PROFESIONAL */
+    .nav-container {
+      background: white;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1rem 2rem;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      justify-content: center;
+      gap: 2rem;
+    }
+
+    nav a {
+      color: #2c3e50;
+      text-decoration: none;
+      font-weight: 500;
+      padding: 0.5rem 1rem;
+      border-radius: 4px;
+      transition: all 0.3s ease;
+      text-transform: uppercase;
+      font-size: 0.9rem;
+      letter-spacing: 0.5px;
+    }
+
+    nav a:hover {
+      background: #3498db;
+      color: white;
+    }
+
+    /* CONTAINER UTAMA */
+    .main-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 3rem 2rem;
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 3rem;
+    }
+
+    /* SECTION KIRI */
+    .left-section {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    /* SECTION KANAN */
+    .right-section {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    /* CARD STYLING */
+    .card {
+      background: white;
+      padding: 2rem;
+      border-radius: 8px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+      border-left: 4px solid #3498db;
+    }
+
+    .card h2 {
+      color: #2c3e50;
+      margin-bottom: 1.5rem;
+      font-size: 1.5rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      border-bottom: 2px solid #ecf0f1;
+      padding-bottom: 0.5rem;
+    }
+
+    .card h3 {
+      color: #34495e;
+      margin: 1.5rem 0 1rem 0;
+      font-size: 1.2rem;
+      font-weight: 500;
+    }
+
+    /* BIODATA STYLING */
+    .bio-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    .bio-item {
+      padding: 0.8rem;
+      background: #f8f9fa;
+      border-radius: 4px;
+      border-left: 3px solid #3498db;
+    }
+
+    .bio-label {
+      font-weight: 600;
+      color: #2c3e50;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .bio-value {
+      color: #34495e;
+      margin-top: 0.3rem;
+    }
+
+    /* PENDIDIKAN STYLING */
+    .education-item {
+      padding: 1rem;
+      background: #f8f9fa;
+      border-radius: 4px;
+      margin-bottom: 1rem;
+      border-left: 3px solid #27ae60;
+    }
+
+    .education-level {
+      font-weight: 600;
+      color: #2c3e50;
+      margin-bottom: 0.3rem;
+    }
+
+    .education-detail {
+      color: #7f8c8d;
+      font-size: 0.9rem;
+    }
+
+    /* KEAHLIAN STYLING */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+    }
+
+    .skill-item {
+      background: #f8f9fa;
+      padding: 1rem;
+      border-radius: 4px;
+      text-align: center;
+      border-bottom: 3px solid #e74c3c;
+      transition: transform 0.2s ease;
+    }
+
+    .skill-item:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    .skill-name {
+      font-weight: 600;
+      color: #2c3e50;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    /* KONTAK STYLING */
+    .contact-grid {
+      display: grid;
+      gap: 1rem;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      padding: 1rem;
+      background: #f8f9fa;
+      border-radius: 4px;
+      border-left: 3px solid #f39c12;
+    }
+
+    .contact-icon {
+      width: 20px;
+      height: 20px;
+      margin-right: 1rem;
+      color: #3498db;
+      font-weight: bold;
+    }
+
+    .contact-label {
+      font-weight: 600;
+      color: #2c3e50;
+      min-width: 80px;
+    }
+
+    .contact-value {
+      color: #34495e;
+    }
+
+    /* FOOTER PROFESIONAL */
+    footer {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 2rem;
+      margin-top: 3rem;
+    }
+
+    .footer-content {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    /* RESPONSIVE DESIGN */
+    @media (max-width: 768px) {
+      .header-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 1rem;
+      }
+
+      .profile-image {
+        width: 150px;
+        height: 150px;
+        margin: 0 auto;
+      }
+
+      .profile-info h1 {
+        font-size: 2.2rem;
+      }
+
+      .main-container {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        padding: 2rem 1rem;
+      }
+
+      nav ul {
+        flex-wrap: wrap;
+        gap: 1rem;
+      }
+
+      .bio-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .skills-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header-container">
+    <div class="header-content">
+      <img src="hasna.png" alt="Hasna Putri Aleta" class="profile-image" />
+      <div class="profile-info">
+        <h1>Hasna Putri Aleta</h1>
+        <div class="profile-title">Office Management Specialist | Administrative Professional</div>
+        <div class="profile-summary">
+          Fresh graduate dengan spesialisasi dalam manajemen perkantoran dan administrasi. 
+          Memiliki komitmen tinggi terhadap efisiensi operasional dan pelayanan berkualitas.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="nav-container">
+    <nav>
+      <ul>
+        <li><a href="#about">Profil</a></li>
+        <li><a href="#biodata">Biodata</a></li>
+        <li><a href="#education">Pendidikan</a></li>
+        <li><a href="#skills">Keahlian</a></li>
+        <li><a href="#contact">Kontak</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <div class="main-container">
+    <div class="left-section">
+      
+      <section id="about" class="card">
+        <h2>Profil Profesional</h2>
+        <p>
+          Sebagai fresh graduate dengan latar belakang pendidikan Manajemen Perkantoran, saya memiliki 
+          passion yang tinggi dalam bidang administrasi dan sekretaris. Dengan kemampuan adaptasi yang 
+          cepat dan semangat belajar yang tinggi, saya siap memberikan kontribusi optimal dalam 
+          mendukung operasional perusahaan dan mencapai target organisasi.
+        </p>
+        <p style="margin-top: 1rem;">
+          Saya memiliki pemahaman yang baik tentang sistem administrasi modern, pengelolaan dokumen, 
+          dan komunikasi bisnis yang efektif. Keterampilan interpersonal yang kuat memungkinkan saya 
+          bekerja dengan baik dalam tim maupun secara mandiri.
+        </p>
+      </section>
+
+      <section id="education" class="card">
+        <h2>Riwayat Pendidikan</h2>
+        
+        <div class="education-item">
+          <div class="education-level">Sekolah Menengah Kejuruan</div>
+          <div class="education-detail">
+            <strong>SMKN 11 Bandung</strong><br>
+            Program Keahlian: Otomatisasi dan Tata Kelola Perkantoran<br>
+            Periode: 2024 - 2027 (In Progress)
+          </div>
+        </div>
+
+        <div class="education-item">
+          <div class="education-level">Sekolah Menengah Pertama</div>
+          <div class="education-detail">
+            <strong>SMPN 47 Bandung</strong><br>
+            Periode: 2022 - 2024<br>
+            Lulus dengan prestasi baik
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <div class="right-section">
+      
+      <section id="biodata" class="card">
+        <h2>Data Pribadi</h2>
+        <div class="bio-grid">
+          <div class="bio-item">
+            <div class="bio-label">Nama Lengkap</div>
+            <div class="bio-value">Hasna Putri Aleta</div>
+          </div>
+          <div class="bio-item">
+            <div class="bio-label">Tempat, Tgl Lahir</div>
+            <div class="bio-value">Bandung, Agustus 2008</div>
+          </div>
+          <div class="bio-item">
+            <div class="bio-label">Status Keluarga</div>
+            <div class="bio-value">Anak pertama dari 3 bersaudara</div>
+          </div>
+          <div class="bio-item">
+            <div class="bio-label">Kota Domisili</div>
+            <div class="bio-value">Cimahi</div>
+          </div>
+        </div>
+        
+        <div class="bio-item" style="margin-top: 1rem;">
+          <div class="bio-label">Alamat Lengkap</div>
+          <div class="bio-value">Jalan Belakang Yogya Cibabat Gang Anum, Cimahi</div>
+        </div>
+      </section>
+
+      <section id="skills" class="card">
+        <h2>Keahlian & Kompetensi</h2>
+        <div class="skills-grid">
+          <div class="skill-item">
+            <div class="skill-name">Microsoft Office Suite</div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-name">Data Entry & Processing</div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-name">Teamwork & Collaboration</div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-name">Business Communication</div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-name">Document Management</div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-name">Administrative Support</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="card">
+        <h2>Informasi Kontak</h2>
+        <div class="contact-grid">
+          <div class="contact-item">
+            <div class="contact-icon">@</div>
+            <div class="contact-label">Email:</div>
+            <div class="contact-value">hasna.aleta@email.com</div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📱</div>
+            <div class="contact-label">Telepon:</div>
+            <div class="contact-value">+62 8xx-xxxx-xxxx</div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">🏠</div>
+            <div class="contact-label">Alamat:</div>
+            <div class="contact-value">Cimahi, Jawa Barat</div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-content">
+      <p>&copy; 2025 Hasna Putri Aleta. Professional Profile - All Rights Reserved.</p>
+      <p style="margin-top: 0.5rem; font-size: 0.9rem; opacity: 0.8;">
+        Dokumen ini bersifat rahasia dan hanya untuk keperluan profesional.
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>
